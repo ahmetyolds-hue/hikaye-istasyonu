@@ -1,0 +1,20 @@
+name = "hikaye-istasyonu-anket"
+main = "worker.mjs"
+compatibility_date = "2026-11-30"
+workers_dev = false
+preview_urls = false
+
+[vars]
+SURVEY_ACTIVE = "0"
+
+[[routes]]
+pattern = "hikayeistasyonu.org/api/anket/*"
+zone_name = "hikayeistasyonu.org"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hikaye-istasyonu-anket"
+database_id = "REPLACE_WITH_DATABASE_ID"
+
+[triggers]
+crons = ["0 3 * * *"]
