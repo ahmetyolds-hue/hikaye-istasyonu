@@ -19,7 +19,7 @@ async function sha256(s) {
   return [...new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s)))].map(x=>x.toString(16).padStart(2,"0")).join("");
 }
 function randomToken(n) {
-  return btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(n)))).replace(/\\+/g,"-").replace(/\\//g,"_").replace(/=+$/,"");
+  return btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(n)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
 }
 async function authorized(request,env) {
   const key=env.ADMIN_KEY;
@@ -32,7 +32,7 @@ async function authorized(request,env) {
 }
 async function readJson(request) {
   if (request.headers.get("Origin")!==ORIGIN) throw new Error("origin");
-  if (!/^application\\/json(?:;|$)/i.test(request.headers.get("Content-Type")||"")) throw new Error("type");
+  if (!/^application\/json(?:;|$)/i.test(request.headers.get("Content-Type")||"")) throw new Error("type");
   if (Number(request.headers.get("Content-Length"))>2048 || !request.body) throw new Error("size");
   const reader=request.body.getReader(); let total=0; const parts=[];
   while(true){const {value,done}=await reader.read(); if(done)break;total+=value.byteLength;
