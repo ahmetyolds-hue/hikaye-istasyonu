@@ -798,3 +798,19 @@ a[aria-disabled="true"]{pointer-events:none;opacity:.75}
 
 
 
+
+
+/* İlk Durak anketi */
+.anket-alani{scroll-margin-top:6rem}
+.anket-kisa-baslik{display:block;color:#e0bc68;font-weight:700;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.45rem}
+.anket-alani h3{margin:.1rem 0 .4rem;color:#f7e8c6;font:700 clamp(1.5rem,2.2vw,1.85rem)/1.2 Georgia,serif}
+.anket-alani p{margin:0;color:#e0d5bd}
+.anket-oge{margin-top:.95rem;padding:1.05rem;border:1px solid #a68536;border-radius:12px;background:linear-gradient(140deg,#172b45,#101e34)}
+.anket-oge h4{margin:0 0 .45rem;color:#f7e8c6;font:700 1.16rem/1.35 Georgia,serif}
+.anket-oge p{font-size:.94rem;line-height:1.6}
+.anket-eylemler{display:flex;flex-wrap:wrap;align-items:center;gap:.58rem 1rem;margin-top:.8rem}
+.anket-eylemler .btn{box-sizing:border-box;min-height:48px;padding:.7rem .95rem;font-size:.88rem;text-align:center}
+.anket-eylemler .btn:focus-visible{outline:2px solid #fff3cc;outline-offset:4px}
+.anket-eylemler small{display:block;color:#d5c7ab;font-size:.78rem}
+.kesif-alanlari{margin-top:1.4rem;padding-top:1.2rem;border-top:1px solid #a685366b}
+@media(max-width:540px){.anket-oge{padding:.8rem}.anket-eylemler{display:grid}.anket-eylemler .btn{justify-content:center;padding:.7rem .45rem}}
