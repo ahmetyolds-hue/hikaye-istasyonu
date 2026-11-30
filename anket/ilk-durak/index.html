@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>İlk Durak Anketi — Hikâye İstasyonu</title>
+<link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/assets/stil.css"><link rel="stylesheet" href="/assets/anket.css"></head>
+<body><main class="anket-kap">
+<a class="anket-donus" href="/#kitaplar">← Hikâye İstasyonu'na dön</a>
+<header class="anket-bas"><img src="/assets/img/logo-amblem.webp" width="64" height="64" alt=""><p class="etiket">Hikâye İstasyonu · 1. Durak</p><h1>İlk durağımızda neredeyiz?</h1><p>Telefon Melefon Yok — Şermin Yaşar</p><p>30 saniyelik mini anket. Herkes kendi hızında okur!</p></header>
+<p class="anket-not">Katılım gönüllüdür. İsim, okul, telefon veya e-posta istemiyoruz. Kayıtlı yolcular veliye gönderilecek özel bağlantıyı kullanabilir. Genel bağlantıda kişiyi tanımlayan bilgi istenmez.</p>
+<form id="okuma-anketi" autocomplete="off">
+<fieldset><legend>1. İlk durak kitabımızı edindin mi?</legend>
+<label><input required type="radio" name="edinme" value="satin">Evet, satın aldım.</label>
+<label><input type="radio" name="edinme" value="odunc">Evet, ödünç aldım.</label>
+<label><input type="radio" name="edinme" value="mevcut">Evet, zaten kitaplığımda vardı.</label>
+<label><input type="radio" name="edinme" value="hayir">Henüz edinmedim.</label></fieldset>
+<fieldset id="okuma"><legend>2. Okuma yolculuğunun hangi aşamasındasın?</legend>
+<label><input required type="radio" name="okuma" value="baslamadi">Henüz başlamadım.</label>
+<label><input type="radio" name="okuma" value="basladi">Okumaya başladım.</label>
+<label><input type="radio" name="okuma" value="yari">Kitabın yarısına geldim.</label>
+<label><input type="radio" name="okuma" value="bitiriyor">Bitirmek üzereyim.</label>
+<label><input type="radio" name="okuma" value="bitti">Kitabı bitirdim!</label></fieldset>
+<fieldset id="destek" hidden disabled><legend>3. Başlamana yardımcı olmak için ne yapabiliriz? (İsteğe bağlı)</legend>
+<label><input type="radio" name="destek" value="nerede">Kitabı nereden edineceğimi öğrenmek istiyorum.</label>
+<label><input type="radio" name="destek" value="erisim">Kitaba ulaşmakta zorlanıyorum.</label>
+<label><input type="radio" name="destek" value="zaman">Okumak için biraz daha zamana ihtiyacım var.</label>
+<label><input type="radio" name="destek" value="diger">Başka bir nedenim var.</label></fieldset>
+<p id="anket-durum" role="status" aria-live="polite">Anket henüz veri kabul etmiyor.</p>
+<button class="btn btn-altin" id="gonder" type="button" disabled>Yanıtımı gönder</button>
+<noscript><p>Anket için JavaScript gereklidir. Bu sayfa yanıt kaydetmez.</p></noscript>
+</form>
+<p class="anket-not">Veli soruları: <a href="mailto:info@hikayeistasyonu.org">info@hikayeistasyonu.org</a></p>
+</main><script src="/assets/anket.js" defer></script></body></html>
