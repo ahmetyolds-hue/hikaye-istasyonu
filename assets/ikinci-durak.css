@@ -1,0 +1,25 @@
+/* İkinci Durak; onaylı tasarımın mevcut siteye uyarlanması. */
+.durak02-hero{background:#0b1d3a;isolation:isolate;position:relative;overflow:hidden;border-bottom:1px solid #d4af3755;color:#eadfc8}
+.durak02-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#071427 4%,#071427ef 29%,#07142730 100%),linear-gradient(0deg,#071427c9,transparent 33%),url("img/ikinci-durak-saha.webp") center 60%/cover no-repeat}
+.durak02-lead{min-height:570px;display:grid;align-items:center;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:42px;padding-top:46px;padding-bottom:46px}
+.durak02-eyebrow{font-size:.72rem;text-transform:uppercase;letter-spacing:.21em;color:#e8cb72;font-weight:700}
+.durak02-hero h1{color:#f7e8c6;font-size:clamp(3rem,7.6vw,6rem);letter-spacing:-.045em;line-height:1.08;margin:.25rem 0}
+.durak02-tag{font-size:clamp(1.05rem,2.6vw,1.44rem);line-height:1.35;max-width:34ch;margin:.65rem 0}
+.durak02-ticket{display:inline-flex;flex-wrap:wrap;gap:.4rem 1rem;border:1px solid #e8cb7266;border-radius:5px;background:#0b1d3ae8;padding:.55rem .95rem;color:#f7e8c6;margin:.85rem 0 1.2rem}
+.durak02-button{min-height:46px}.durak02-join{display:inline-flex;align-items:center;min-height:46px;margin-left:.6rem;text-underline-offset:4px;color:#f7e8c6}
+.durak02-cover{display:block;width:min(100%,260px);height:auto;aspect-ratio:783/1186;object-fit:contain;margin:auto;transform:rotate(3deg);border-radius:3px;box-shadow:0 12px 58px #000c;border:1px solid #e8cb7266}
+.durak02-book{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:start;gap:52px;padding-top:68px;padding-bottom:68px;scroll-margin-top:90px}
+.durak02-book h2{color:#f7e8c6;font-size:clamp(2rem,4vw,3.1rem);margin:.35rem 0 1rem}
+.durak02-box{padding:25px;border:1px solid #e8cb7244;border-radius:12px;background:#102542}
+.durak02-box h3{color:#f7e8c6;font-size:1.5rem;margin:.35rem 0 .65rem}
+.durak02-small{font-size:.85rem;color:#c6b99f}.durak02-sources{margin:.7rem 0 0}.durak02-sources a{color:#e8cb72;text-decoration:underline;text-underline-offset:4px}
+.durak02-archive{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);align-items:center;gap:22px;padding:20px;border:1px solid #e8cb7244;border-radius:14px;align-self:start;scroll-margin-top:90px}
+.durak02-archive img{width:100%;height:auto;aspect-ratio:1122/1402;object-fit:contain;border-radius:6px}
+.durak02-archive h3{color:#f7e8c6;font-size:clamp(1.24rem,2.3vw,1.85rem);margin:.3rem 0 .65rem}
+@media(max-width:680px){
+.durak02-lead{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:35px;padding-bottom:35px;min-height:0}
+.durak02-hero::before{background:linear-gradient(180deg,#071427ed 0%,#0714279c 63%,#07142773),url("img/ikinci-durak-saha.webp") 54% center/cover}
+.durak02-cover{width:155px}.durak02-book{grid-template-columns:minmax(0,1fr);gap:22px;padding-top:44px;padding-bottom:44px}
+.durak02-archive{grid-template-columns:92px minmax(0,1fr);gap:15px;padding:15px}
+}
+@media(prefers-reduced-motion:reduce){.durak02-cover{transform:none}}
