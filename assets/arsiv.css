@@ -1,0 +1,91 @@
+/* Sadece arşiv taslağı: mevcut renk/marka değişmez. */
+#kitaplar .arsiv{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start;gap:1.4rem}
+.hatiralar{border:1px solid #e8cb7244;border-radius:14px;background:#09172b;overflow:hidden;min-width:0;scroll-margin-top:90px;}
+.hatiralar summary{display:grid;grid-template-columns:120px minmax(0,1fr);gap:15px 18px;align-items:center;list-style:none;padding:20px;cursor:pointer}
+.hatiralar summary::-webkit-details-marker{display:none}.hatiralar summary img{width:120px;aspect-ratio:1122/1402;object-fit:contain;border-radius:6px;grid-row:span 2}
+.hatiralar summary h3{color:var(--krem);font-size:clamp(1.3rem,2.3vw,1.85rem);margin:.3rem 0 .45rem}
+.hatiralar .hatira-toggle{font-size:.83rem;color:var(--altin-acik);font-weight:600;grid-column:2;align-self:start;display:flex;align-items:center;gap:.5rem}
+.hatiralar .hatira-toggle::after{content:'⌄';font-size:1.1rem}.hatiralar[open] .hatira-toggle::after{content:'⌃'}.hatiralar .acik,.hatiralar[open] .kapali{display:none}.hatiralar[open] .acik{display:inline}
+.hatira-icerik{border-top:1px solid #e8cb7244;background:linear-gradient(160deg,#10213c,#09172b 85%);padding:18px 20px 20px}
+.hatira-head{display:flex;gap:10px;justify-content:space-between;align-items:baseline;margin-bottom:16px}.hatira-head h4{font-family:var(--baslik);font-size:1.38rem;color:var(--krem);margin:0;line-height:1.2}.hatira-head span{font-size:.72rem;color:var(--metin-soluk);white-space:nowrap}
+.hatira-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}.hatira-grid figure{margin:0;min-width:0}.hatira-label{font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--altin-acik);font-weight:600;margin:0 0 6px}
+.hatira-photo{padding:0;display:grid;place-items:center;border:1px solid #e8cb7244;border-radius:6px;background:#071427;overflow:hidden;width:100%;aspect-ratio:1;cursor:zoom-in}.hatira-photo img{width:100%;height:100%;object-fit:contain;display:block}
+.hatira-grid figcaption{font-size:.82rem;color:var(--krem);line-height:1.5;margin-top:7px;font-weight:600}.hatira-grid figcaption small{display:block;font-size:.72rem;font-weight:400;color:var(--metin-soluk);margin-top:2px}
+.hatira-film{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,136px) minmax(0,1fr);gap:15px;align-items:center;border-top:1px solid #e8cb7233;padding-top:16px}.hatira-film-frame{position:relative;aspect-ratio:9/16;width:100%;background:#071427;overflow:hidden;border:1px solid #e8cb7244;border-radius:6px}.hatira-film-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.hatira-film-frame .overplay{position:absolute;display:grid;place-items:center;left:50%;top:50%;transform:translate(-50%,-50%);border:1px solid #e8cb7277;background:#071427dd;color:#fff;border-radius:50%;width:44px;height:44px;font-size:16px;cursor:pointer}.hatira-film-frame .overplay[hidden]{display:none}.hatira-film h4{font:700 1.35rem/1.2 var(--baslik);color:var(--krem);margin:4px 0 8px}.hatira-film p:last-child{font-size:.8rem;color:var(--metin-soluk);margin-top:8px}.hatira-izle{margin-top:10px;display:inline-flex;gap:8px;align-items:center;border:1px solid #e8cb7277;background:#0b1d3a;border-radius:999px;padding:7px 14px;color:var(--altin-acik);font:600 .8rem var(--govde);cursor:pointer;min-height:44px}
+.hatira-not{border-top:1px solid #e8cb7233;color:var(--metin-soluk);margin-top:16px;padding-top:12px;font-size:.73rem}.hatira-not strong{color:var(--altin-acik)}
+#hatira-dialog{background:#071427;color:var(--krem);border:1px solid #e8cb7277;border-radius:10px;width:min(92vw,780px);max-height:90vh;padding:12px}#hatira-dialog::backdrop{background:#000c}#hatira-dialog img{max-width:100%;max-height:76vh;object-fit:contain;margin:auto}#hatira-dialog button{display:block;margin:0 0 8px auto;background:#0b1d3a;color:var(--krem);padding:8px 14px;cursor:pointer;border:1px solid #e8cb7277;border-radius:6px}
+@media(max-width:900px){#kitaplar .arsiv{grid-template-columns:1fr}}
+@media(max-width:680px){.hatiralar summary{grid-template-columns:76px minmax(0,1fr);gap:10px 13px;padding:14px}.hatiralar summary img{width:76px}.hatira-icerik{padding:15px}.hatira-grid{gap:12px}.hatira-film{grid-template-columns:minmax(0,116px) minmax(0,1fr);gap:12px}.hatira-head h4{font-size:1.2rem}.hatira-grid figcaption{font-size:.76rem}}
+
+#kitaplar .arsiv{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:1.4rem;align-items:start}
+.peron-arsiv{min-width:0}
+.peron-banner{border:1px solid #ad8645;min-height:146px;display:flex;align-items:flex-end;border-radius:12px;padding:20px 23px;background:linear-gradient(90deg,#071222f2 2%,#071222b5 42%,#07122210 100%),url("img/hikaye-istasyonu-hero-background.webp") center 57%/cover;box-shadow:inset 0 0 32px #07122255}
+.peron-banner h3{font-family:var(--baslik);font-size:clamp(1.65rem,2.5vw,2.1rem);line-height:1.08;color:#fff2ce;margin:.25rem 0 .45rem}
+.peron-banner p{margin:0;color:#e4d6b2;font-size:.81rem;font-weight:500}
+.peron-banner .peron-kicker{color:#f0cc7a;font-size:.67rem;letter-spacing:.16em;font-weight:700}
+.peron-ray{position:relative;list-style:none;margin:20px 0 0;padding:0 0 0 38px}
+.peron-ray:before{content:"";position:absolute;left:14px;top:0;bottom:-20px;width:8px;border-inline:2px solid #b58b46;background:repeating-linear-gradient(to bottom,transparent 0 7px,#b58b4666 7px 9px,transparent 9px 17px);opacity:.85}
+.peron-durak{position:relative;min-width:0;margin:0 0 24px}
+.peron-numara{position:absolute;top:17px;left:-38px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#f3d393;color:#132035;font:700 .8rem var(--govde);border:3px solid #25354a;box-shadow:0 0 0 1px #ca9c59}
+.peron-durak:before{content:"";position:absolute;top:34px;left:-8px;width:8px;height:2px;background:#b58b46}
+.peron-arsiv .hatiralar{border:1px solid #a780474d;border-radius:12px;overflow:visible;background:#0a192d}
+.peron-arsiv .hatiralar summary{position:relative;grid-template-columns:87px minmax(0,1fr);padding:14px 18px 16px;background:linear-gradient(120deg,#14273f,#111b2e);border-radius:11px}
+.peron-arsiv .hatiralar[open] summary{border-radius:11px 11px 0 0}
+.peron-arsiv .hatiralar summary img{width:87px}
+.peron-arsiv .hatiralar summary h3{font-size:clamp(1.2rem,2vw,1.65rem)}
+.peron-arsiv .hatiralar summary .durak02-eyebrow{color:#f6d58e}
+.peron-arsiv .hatira-icerik{border-radius:0 0 11px 11px;padding:16px;background:linear-gradient(160deg,#0e1c30,#0b1729)}
+.peron-arsiv .hatira-grid{gap:13px}
+.peron-arsiv .hatira-film{padding:16px 14px;border:1px solid #ab844a88;background:radial-gradient(ellipse at 9% 35%,#60432a70,transparent 58%),#071222;border-radius:9px;grid-template-columns:minmax(0,125px) minmax(0,1fr);margin-bottom:6px}
+.peron-arsiv .hatira-film-frame{border:2px solid #aa864c;border-radius:7px;box-shadow:0 0 18px #f9cc6720}
+.peron-arsiv .hatira-film h4{font-size:clamp(1.15rem,2.2vw,1.5rem);line-height:1.18}
+.peron-arsiv .hatira-film .hatira-label{letter-spacing:.12em}
+.peron-arsiv .hatira-photo{border-color:#aa864c88;padding:5px;aspect-ratio:1;background:#0a1321}
+.peron-arsiv .hatira-photo img{object-fit:contain}
+.peron-arsiv .hatira-head{margin-bottom:13px}
+.peron-arsiv .hatira-head h4{font-size:1.28rem}
+.peron-son{position:relative;display:flex;align-items:center;gap:11px;margin:0 0 0 7px;padding:0;color:#bfaa83;font-size:.77rem;font-style:italic}
+.peron-son span{background:#0b1729;position:relative;display:grid;place-items:center;color:#f4cb81;border:1px solid #b58b46;border-radius:50%;width:24px;height:24px;font-style:normal}
+@media(max-width:900px){#kitaplar .arsiv{grid-template-columns:1fr}}
+@media(max-width:500px){
+.peron-banner{min-height:117px;padding:16px}
+.peron-ray{padding-left:26px;margin-top:15px}.peron-ray:before{left:8px;width:7px}.peron-numara{left:-26px;width:24px;height:24px;font-size:.65rem;top:16px;border:2px solid #324155}.peron-durak:before{top:28px;left:-3px;width:3px}
+.peron-arsiv .hatiralar summary{padding:12px;grid-template-columns:64px minmax(0,1fr);gap:9px}
+.peron-arsiv .hatiralar summary img{width:64px}
+.peron-arsiv .hatira-icerik{padding:12px}
+.peron-arsiv .hatira-film{grid-template-columns:minmax(0,100px) minmax(0,1fr);padding:10px;gap:9px}
+.peron-arsiv .hatira-film p{font-size:.78rem}
+.peron-arsiv .hatira-head{flex-wrap:wrap;gap:4px}
+.peron-arsiv .hatira-grid{gap:10px}
+.peron-arsiv .hatira-photo{padding:3px}
+.peron-arsiv .hatira-izle{padding:7px 11px}
+.peron-son{margin-left:1px}
+}
+@media(max-width:350px){.peron-arsiv .hatira-film{grid-template-columns:minmax(0,88px) minmax(0,1fr)}.peron-arsiv .hatira-izle{font-size:.72rem}.peron-arsiv .hatira-head h4{font-size:1.1rem}}
+#kitaplar .arsiv{grid-template-columns:minmax(0,1fr);gap:2rem}
+@media(min-width:901px){
+.peron-banner{min-height:190px;padding:25px 30px;background-position:center 61%}
+.peron-arsiv .hatiralar summary{grid-template-columns:95px minmax(0,1fr) auto;gap:16px 22px;padding:18px 24px}
+.peron-arsiv .hatiralar summary img{width:95px;grid-row:1}
+.peron-arsiv .hatiralar summary .hatira-toggle{grid-column:3;align-self:center}
+.peron-arsiv .hatira-icerik{padding:22px}
+.peron-arsiv .hatira-grid{grid-template-columns:1.45fr 1fr 1fr;gap:18px;align-items:start}
+.peron-arsiv .hatira-film{grid-column:auto;grid-template-columns:minmax(0,148px) minmax(0,1fr);padding:14px;gap:13px}
+.peron-arsiv .hatira-film h4{font-size:clamp(1.15rem,1.8vw,1.5rem)}
+.peron-arsiv .hatira-photo{aspect-ratio:1}
+#kitaplar .kategoriler{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:2rem;align-items:start}
+#kitaplar .kategoriler .fon-galeri{border-top:0;padding-top:0;margin-top:0;border-left:1px solid #a685367d;padding-left:2rem}
+}
+@media(min-width:901px) and (max-width:1100px){
+.peron-arsiv .hatira-grid{grid-template-columns:1fr 1fr}
+.peron-arsiv .hatira-film{grid-column:1/-1}
+#kitaplar .kategoriler{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:1.4rem}
+#kitaplar .kategoriler .fon-galeri{padding-left:1.4rem}
+}
+#kitaplar .film-poster{width:100%;height:100%;display:block;object-fit:contain}
+#kitaplar video[hidden],#kitaplar .film-poster[hidden],#kitaplar .overplay[hidden],#kitaplar .film-hata[hidden]{display:none}
+#kitaplar .hatiralar summary:focus-visible,#kitaplar .hatira-photo:focus-visible,#kitaplar .hatira-izle:focus-visible,#kitaplar .overplay:focus-visible,#hatira-dialog button:focus-visible{outline:2px solid #f3d393;outline-offset:3px}
+#kitaplar .hatira-izle{min-height:44px}
+#hatira-dialog img{display:block;width:auto;height:auto;max-width:100%;max-height:76vh;max-height:76dvh}
+#hatira-dialog button{min-height:44px}
+#kitaplar .film-hata{color:#f7e8c6;font-size:.8rem}
